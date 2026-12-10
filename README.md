@@ -1,40 +1,25 @@
-## Olá, sou Yago Martins, desenvolvedor fullstack júnior, bacharel em ciência da computação 🖖
-Amante da tecnologia, programação, eletrônica, música, filmes e livros de ficção, solucionador de problemas. Formado em Bacharelado em Ciência da Computação na Faculdade das Américas (FAM), estou em busca da minha primeira oportunidade na área da tecnologia. Enquanto isso, desenvolvo projetos pessoais full-stack com **Laravel** e **Vue.js**, além de automações e soluções de back-end.
+## Olá, sou Yago Martins 👋
 
-### Atualmente estou estudando 📖:
-- PHP, Laravel
-- Vue 3, Inertia.js, Vuetify
-  
-### Tenho conhecimentos em 📚:
-- PHP, Laravel
-- Vue.js, TypeScript, React
-- Python, FastAPI, Flask, Django, Playwright
-- Java, Spring
-- SQL, PostgreSQL, MySQL, SQLite
-- Docker e Docker Compose
-- Versionamento de código com Git e GitHub
+**Desenvolvedor Full Stack Júnior** · Bacharel em Ciência da Computação (FAM, 2026) · Belém/PA · Aberto a vagas remotas ou na região de Belém
 
-  
-##
-  
-<div style="display: inline_block"><br>
-  <img align="center" alt="PHP" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" />
-  <img align="center" alt="Laravel" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" />
-  <img align="center" alt="Vue" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" />
-  <img align="center" alt="Vuetify" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuetify/vuetify-original.svg" />
-  <img align="center" alt="Ts" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" />
-  <img align="center" alt="React" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" />
-  <img align="center" alt="Python" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img align="center" alt="Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
-  <img align="center" alt="Spring" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />
-  <img align="center" alt="postgresql" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" />
-  <img align="center" alt="mysql" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" />
-  <img align="center" alt="docker" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" />
-  <img align="center" alt="Git" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-</div>
+Meu diferencial é unir experiência administrativa real com desenvolvimento. Trabalho há mais de 4 anos na Polícia Civil do Estado do Pará com controle patrimonial, almoxarifado, protocolos e documentos de licitação — e foi dessa rotina que saíram minhas automações e sistemas: com **Python e Playwright**, automatizo tarefas repetitivas em sistemas web; com **PHP/Laravel, Vue.js e PostgreSQL**, desenvolvo aplicações web completas.
 
-<br>
+### 🚀 Projetos em destaque
 
-### Onde me encontrar 🌐:
+- **[controle-agua-pcpa](https://github.com/yagowill/controle-agua-pcpa)** — Sistema web de controle de entrega de garrafões de água (SCEA), com Laravel, Inertia.js, Vue 3, Vuetify, PostgreSQL e Docker, substituindo processos manuais em papel e planilhas por fluxo digital auditável com QR Code.
+- **[robo-patrimonio](https://github.com/yagowill/robo-patrimonio)** — Automação em Python com Playwright para rotinas patrimoniais no SispatWeb, reduzindo tarefas manuais repetitivas.
+- **[utilitario-patrimonio](https://github.com/yagowill/utilitario-patrimonio)** — Ferramenta em TypeScript para apoiar conferências e rotinas do setor de patrimônio.
+- **[kinetic-workout](https://github.com/yagowill/kinetic-workout)** — Projeto pessoal full stack com Nuxt, Vue e Supabase, em desenvolvimento ativo.
+
+### 🛠️ Stack
+
+- **Automação:** Python, Playwright, Selenium, PyAutoGUI
+- **Front-end:** JavaScript, TypeScript, Vue.js, Nuxt, React, Inertia.js, Vuetify
+- **Back-end:** PHP, Laravel, Java, Spring, Node.js, FastAPI, Flask, Django, APIs REST
+- **Dados e infraestrutura:** PostgreSQL, MySQL, SQLite, SQL, Docker, Docker Compose, Git e GitHub
+
+### 🌐 Onde me encontrar
+
 - **Portfólio:** [yagowill.com.br](https://yagowill.com.br)
+- **LinkedIn:** [linkedin.com/in/yagowill](https://www.linkedin.com/in/yagowill)
 - **GitHub:** [github.com/yagowill](https://github.com/yagowill)
